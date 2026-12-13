@@ -91,6 +91,8 @@ The system was validated through simulation and hardware testing to ensure relia
 
 ![Emergency Message](https://github.com/Avineesh28/Collision-Detection-System-in-Vehicular-Ad-Hoc-Networks-VANETs-/assets/79737929/d353a00d-2179-416c-b485-ecc596f0bd56)
 
+
+
 ---
 
 ## Skills Demonstrated
